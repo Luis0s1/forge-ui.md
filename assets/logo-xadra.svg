@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <clipPath id="rounded-bg">
+      <rect x="32" y="32" width="448" height="448" rx="96" ry="96" />
+    </clipPath>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="-8" dy="14" stdDeviation="12" flood-color="#091526" flood-opacity="0.38" />
+      <feDropShadow dx="-2" dy="4" stdDeviation="4" flood-color="#091526" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Fundo quadriculado arredondado -->
+  <g clip-path="url(#rounded-bg)">
+    <rect x="32" y="32" width="224" height="224" fill="#F2EFE9" />
+    <rect x="256" y="32" width="224" height="224" fill="#0066FF" />
+    <rect x="32" y="256" width="224" height="224" fill="#0066FF" />
+    <rect x="256" y="256" width="224" height="224" fill="#F2EFE9" />
+  </g>
+
+  <!-- Torre de xadrez com sombra vetorial suave -->
+  <g filter="url(#soft-shadow)" stroke="#182232" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Coroa / Ameias -->
+    <path d="M156 108 H194 V134 H237 V108 H275 V134 H318 V108 H356 V174 H156 Z" fill="#FFFFFF" />
+    
+    <!-- Colarinho superior -->
+    <rect x="168" y="174" width="176" height="24" rx="10" fill="#FFFFFF" />
+    
+    <!-- Corpo da torre -->
+    <path d="M182 198 L166 346 H346 L330 198 Z" fill="#FFFFFF" />
+    
+    <!-- Base superior -->
+    <rect x="154" y="346" width="204" height="26" rx="12" fill="#FFFFFF" />
+    
+    <!-- Base inferior -->
+    <rect x="138" y="372" width="236" height="32" rx="14" fill="#FFFFFF" />
+  </g>
+</svg>
