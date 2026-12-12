@@ -1,91 +1,43 @@
-<div align="left">
-  <img src="https://raw.githubusercontent.com/Luis0s1/atelier-forge/main/assets/logo.svg" alt="Atelier Forge logo" width="52" height="52" />
-  <h1>atelier-forge</h1>
-  <p><strong>Modular design engineering system, 3D Virtual OS showcase, and local SEO/Design auditor built for AI coding agents and modern web interfaces.</strong></p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo.svg" alt="forge-ui-md Logo" width="60" height="60" />
+  <h1>forge ui .md</h1>
+  <p><strong>Modular Design Engineering, Optical Liquid Glass SDF, Virtual OS 3D &amp; Anti-AI System (60-30-10) for AI Coding Agents.</strong></p>
+  <p>
+    <a href="https://luis0s1.github.io/forge-ui-md/"><img src="https://img.shields.io/badge/live_demo-GitHub_Pages-38BDF8?style=flat-square" alt="Live Demo" /></a>
+    <img src="https://img.shields.io/badge/version-1.3.0-10B981?style=flat-square" alt="Version 2.0.0" />
+    <img src="https://img.shields.io/badge/palette-60--30--10_Obsidian-09090B?style=flat-square" alt="Palette 60-30-10" />
+    <img src="https://img.shields.io/badge/agents-Claude_%7C_Codex_%7C_Cursor_%7C_Gemini-27272A?style=flat-square" alt="Agents" />
+  </p>
 </div>
-
-<p>
-  <a href="https://github.com/Luis0s1/atelier-forge/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/version-1.0.1-10B981?style=flat-square" alt="Version 1.0.1" /></a>
-  <a href="https://luis0s1.github.io/atelier-forge/"><img src="https://img.shields.io/badge/live_demo-GitHub_Pages-38BDF8?style=flat-square" alt="Live Demo" /></a>
-  <img src="https://img.shields.io/badge/palette-60--30--10_Obsidian-09090B?style=flat-square" alt="Palette 60-30-10" />
-  <img src="https://img.shields.io/badge/agents-Claude_%7C_Codex_%7C_Cursor_%7C_Gemini-27272A?style=flat-square" alt="Supported agents" />
-  <a href="./CREDITS.md"><img src="https://img.shields.io/badge/license-MIT-3F3F46?style=flat-square" alt="License MIT" /></a>
-</p>
 
 ---
 
 #### About
-**atelier-forge** removes the generic "made by AI" look (*anti-AI slop*) from generated websites and turns any coding agent (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf**, or **Gemini**) into a principal design engineer and full-stack architect.
+## Sobre o `forge ui .md`
 
-Instead of pasting thousands of lines into a single heavy prompt, the repository uses **on-demand routing**: the agent reads `design-instruction.md` first, asks strategic discovery questions before writing code, enforces the **60-30-10** visual proportion (`#09090B` / `#111115` / `#10B981`), and loads only the exact skill modules needed from `.skills/`.
+O **forge ui .md** elimina a estética genérica de "site feito por IA" (*anti-AI slop*) e transforma qualquer agente de código (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf** ou **Gemini**) em um **Principal Design Engineer & Full-Stack Architect**.
 
----
-
-#### What's New in `v1.0.1`
-* **Interactive 3D Virtual OS Showcase:** Dual volumetric **3D Laptop** and **3D Smartphone** with 360° front/back rotation, full-screen expansion mode, safe vertical resizing, and automatic hardware capability detection (3D Full vs. Lite Mode).
-* **Built-in Web App Studio (`Criar App`):** Create site shortcuts or code modular web apps (`manifest.json`, `index.html`, `style.css`, `app.js`) directly inside the virtual devices, with SVG icon export and `.zip` import/export.
-* **Granular Hardware & Privacy Controls:** Camera and microphone streams automatically shut down on exit (`MediaStreamTrack.stop()`), Maps offers **Approximate (~1 km)** vs. **Exact GPS** precision on demand, and local storage stays disabled by default until explicit user consent.
-* **Local SEO + 60-30-10 Design Auditor:** Inspects URLs or raw HTML directly in the browser, flags missing metadata or AI visual clichés, and generates ready-to-use fix prompts.
+Em vez de dezenas de arquivos espalhados, o sistema funciona de forma enxuta: a IA lê `design-instruction.md` primeiro, faz a descoberta rápida antes de codar, aplica a proporção visual **60-30-10** e consulta `MEU-DESIGN-SYSTEM.md` sob demanda.
 
 ---
 
-#### Ecosystem & Reference Projects (`@luis0s1`)
+## Ecossistema Oficial (@luis0s1)
 
-<table>
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Description</th>
-      <th align="center">Live Demo</th>
-      <th align="center">Source</th>
-    </tr>
-  </thead>
-  <tbody>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://luis0s1.github.io/playhub/">
-          <img src="https://raw.githubusercontent.com/Luis0s1/playhub/main/icons/logo.svg" alt="PlayHub" width="22" height="22" align="absmiddle" />
-          &nbsp;<strong>PlayHub</strong>
-        </a>
-      </td>
-      <td>Interactive hub of lightweight web games and browser experiences.</td>
-      <td align="center"><a href="https://luis0s1.github.io/playhub/">Open ↗</a></td>
-      <td align="center"><a href="https://github.com/Luis0s1/playhub">Repo</a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://luis0s1.github.io/xadra-chess-web/">
-          <img src="https://raw.githubusercontent.com/Luis0s1/xadra-chess-web/main/assets/logo.svg" alt="Xadra Chess Web" width="22" height="22" align="absmiddle" />
-          &nbsp;<strong>Xadra Chess Web</strong>
-        </a>
-      </td>
-      <td>Web chess platform with a clean, responsive, touch-friendly interface.</td>
-      <td align="center"><a href="https://luis0s1.github.io/xadra-chess-web/">Open ↗</a></td>
-      <td align="center"><a href="https://github.com/Luis0s1/xadra-chess-web">Repo</a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://luis0s1.github.io/pulsechat/">
-          <img src="https://raw.githubusercontent.com/Luis0s1/pulsechat/main/logo.svg" alt="PulseChat" width="22" height="22" align="absmiddle" />
-          &nbsp;<strong>PulseChat</strong>
-        </a>
-      </td>
-      <td>Low-latency real-time web messaging and communication application.</td>
-      <td align="center"><a href="https://luis0s1.github.io/pulsechat/">Open ↗</a></td>
-      <td align="center"><a href="https://github.com/Luis0s1/pulsechat">Repo</a></td>
-    </tr>
-  </tbody>
-</table>
+| Projeto | Logo | Site | Repositório |
+| :--- | :---: | :--- | :--- |
+| **forge ui .md** | <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo.svg" width="22" height="22" alt="forge-ui-md" /> | [abrir↗](https://luis0s1.github.io/forge-ui-md/) | [Repositório↗](https://github.com/Luis0s1/forge-ui-md) |
+| **PlayHub** | <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> | [abrir↗](https://luis0s1.github.io/playhub/) | [Repositório↗](https://github.com/Luis0s1/playhub) |
+| **Xadra** | <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> | [abrir↗](https://luis0s1.github.io/xadra-offline/) | [Repositório↗](https://github.com/Luis0s1/xadra-offline) |
+| **PulseChat** | <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> | [abrir↗](https://luis0s1.github.io/pulsechat/) | [Repositório↗](https://github.com/Luis0s1/pulsechat) |
 
 ---
 
 #### Architecture
 ```text
-atelier-forge/
+forge-ui.md/
 ├── index.html                    # Main entry, 3D stage, Web App Studio, and modals
 ├── 404.html                      # Custom fallback route for GitHub Pages
-├── README.md                     # Repository showcase and ecosystem index (v1.0.1)
+├── README.md                     # Repository showcase and ecosystem index (v1.0.3)
 ├── CREDITS.md                    # Full attributions for authors, libraries, and tools
 ├── GITHUB_SETUP.txt              # Ready-to-copy GitHub About description, topics & release tag
 ├── design-instruction.md         # MASTER ORCHESTRATOR (read first by every agent)
