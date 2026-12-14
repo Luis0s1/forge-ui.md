@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo.svg" alt="forge-ui-md Logo" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo.svg" alt="forge-ui-md Logo" width="60" height="60" />
   <h1>forge ui .md</h1>
   <p><strong>Modular Design Engineering, Optical Liquid Glass SDF &amp; Anti-AI System (60-30-10) for AI Coding Agents.</strong></p>
   <p>
-    <a href="https://luis0s1.github.io/forge-ui-md/"><img src="https://img.shields.io/badge/live_demo-GitHub_Pages-38BDF8?style=flat-square" alt="Live Demo" /></a>
-    <a href="https://github.com/Luis0s1/forge-ui-md/releases"><img src="https://img.shields.io/badge/version-1.3.0-10B981?style=flat-square" alt="Version 1.3.0" /></a>
+    <a href="https://luis0s1.github.io/forge-ui.md/"><img src="https://img.shields.io/badge/live_demo-GitHub_Pages-38BDF8?style=flat-square" alt="Live Demo" /></a>
+    <a href="https://github.com/Luis0s1/forge-ui.md/releases"><img src="https://img.shields.io/badge/version-1.3.0-10B981?style=flat-square" alt="Version 1.3.0" /></a>
     <img src="https://img.shields.io/badge/color_system-60--30--10_Adaptive-18181B?style=flat-square" alt="Color System 60-30-10" />
     <img src="https://img.shields.io/badge/agents-Claude_%7C_Codex_%7C_Cursor_%7C_Gemini-27272A?style=flat-square" alt="Agents" />
   </p>
@@ -25,10 +25,10 @@ Em vez de despejar milhares de linhas em um prompt único e pesado, o sistema tr
 
 | Projeto | Site | Repositório |
 | :--- | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo.svg" width="22" height="22" alt="forge-ui-md" /> **forge ui .md** | [abrir ↗](https://luis0s1.github.io/forge-ui-md/) | [Repositório ↗](https://github.com/Luis0s1/forge-ui-md) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> **PlayHub** | [abrir ↗](https://luis0s1.github.io/playhub/) | [Repositório ↗](https://github.com/Luis0s1/playhub) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> **Xadra** | [abrir ↗](https://luis0s1.github.io/xadra-offline/) | [Repositório ↗](https://github.com/Luis0s1/xadra-offline) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui-md/main/assets/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> **PulseChat** | [abrir ↗](https://luis0s1.github.io/pulsechat/) | [Repositório ↗](https://github.com/Luis0s1/pulsechat) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo.svg" width="22" height="22" alt="forge-ui.md" /> **forge ui .md** | [abrir ↗](https://luis0s1.github.io/forge-ui.md/) | [Repositório ↗](https://github.com/Luis0s1/forge-ui.md) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> **PlayHub** | [abrir ↗](https://luis0s1.github.io/playhub/) | [Repositório ↗](https://github.com/Luis0s1/playhub) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> **Xadra** | [abrir ↗](https://luis0s1.github.io/xadra-offline/) | [Repositório ↗](https://github.com/Luis0s1/xadra-offline) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> **PulseChat** | [abrir ↗](https://luis0s1.github.io/pulsechat/) | [Repositório ↗](https://github.com/Luis0s1/pulsechat) |
 
 ---
 
@@ -64,7 +64,7 @@ forge-ui-md/
 #### Quick Setup
 ##### 1. Clone or copy into your project root
 ~~~~bash
-git clone https://github.com/Luis0s1/forge-ui-md.git
+git clone https://github.com/Luis0s1/forge-ui.md.git
 ~~~~
 Keep `design-instruction.md`, `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and the `.skills/` folder at the root of your project. Any compatible agent will automatically follow:
 * **Discovery Before Coding:** Asks about goal, audience, visual direction, optional custom color palette (60-30-10), and hosting before generating code.
