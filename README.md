@@ -14,7 +14,7 @@
 
 ## About `forge ui.md`
 
-**forge ui .md** removes the generic *"made by AI"* aesthetic (*anti-AI slop*) and turns any coding agent (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf**, or **Gemini**) into a **Principal Design Engineer & Full-Stack Architect**. 
+**forge ui.md** removes the generic *"made by AI"* aesthetic (*anti-AI slop*) and turns any coding agent (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf**, or **Gemini**) into a **Principal Design Engineer & Full-Stack Architect**. 
 
 Instead of dumping thousands of lines into a single, cumbersome prompt, the system works with **on-demand routing**: the AI reads `design-instruction.md` first, performs a quick discovery before coding, applies the **60-30-10** aspect ratio rule (adaptable to light, dark themes or the project's own palette), and loads only the necessary **skills** from `.skills/`. 
 
