@@ -12,23 +12,22 @@
 
 ---
 
-#### About
-## Sobre o `forge ui .md`
+## About `forge ui .md`
 
-**forge ui .md** removes the generic *"made by AI"* aesthetic (*anti-AI slop*) and turns any coding agent (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf**, or **Gemini**) into a **Principal Design Engineer & Full-Stack Architect**.
+**forge ui .md** removes the generic *"made by AI"* aesthetic (*anti-AI slop*) and turns any coding agent (**Claude Code**, **OpenAI Codex**, **Cursor**, **Windsurf**, or **Gemini**) into a **Principal Design Engineer & Full-Stack Architect**. 
 
-Em vez de despejar milhares de linhas em um prompt único e pesado, o sistema trabalha com **on-demand routing**: a IA lê `design-instruction.md` primeiro, faz uma descoberta rápida antes de codar, aplica a regra de proporção **60-30-10** (adaptável a temas claros, escuros ou à paleta própria do projeto) e carrega apenas as **skills** necessárias de `.skills/`.
+Instead of dumping thousands of lines into a single, cumbersome prompt, the system works with **on-demand routing**: the AI reads `design-instruction.md` first, performs a quick discovery before coding, applies the **60-30-10** aspect ratio rule (adaptable to light, dark themes or the project's own palette), and loads only the necessary **skills** from `.skills/`. 
 
 ---
 
 ## Official Ecosystem (@luis0s1)
 
-| Projeto | Site | Repositório |
+| Project | Website | Repository |
 | :--- | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo.svg" width="22" height="22" alt="forge-ui.md" /> **forge ui .md** | [abrir ↗](https://luis0s1.github.io/forge-ui.md/) | [Repositório ↗](https://github.com/Luis0s1/forge-ui.md) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> **PlayHub** | [abrir ↗](https://luis0s1.github.io/playhub/) | [Repositório ↗](https://github.com/Luis0s1/playhub) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> **Xadra** | [abrir ↗](https://luis0s1.github.io/xadra-offline/) | [Repositório ↗](https://github.com/Luis0s1/xadra-offline) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> **PulseChat** | [abrir ↗](https://luis0s1.github.io/pulsechat/) | [Repositório ↗](https://github.com/Luis0s1/pulsechat) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo.svg" width="22" height="22" alt="forge-ui.md" /> **forge ui .md** | [open ↗](https://luis0s1.github.io/forge-ui.md/) | [Repository ↗](https://github.com/Luis0s1/forge-ui.md) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> **PlayHub** | [open ↗](https://luis0s1.github.io/playhub/) | [Repository ↗](https://github.com/Luis0s1/playhub) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> **Xadra** | [open ↗](https://luis0s1.github.io/xadra-offline/) | [Repository ↗](https://github.com/Luis0s1/xadra-offline) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-ui.md/main/assets/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> **PulseChat** | [open ↗](https://luis0s1.github.io/pulsechat/) | [Repository ↗](https://github.com/Luis0s1/pulsechat) |
 
 ---
 
