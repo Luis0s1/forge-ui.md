@@ -1,7 +1,7 @@
 {
-  "name": "Atelier Forge — Design Engineering & Virtual OS 3D",
-  "short_name": "Atelier Forge",
-  "description": "Sistema modular de Design Engineering, Virtual OS 3D interativo, Web App Studio e auditoria local de SEO + Design 60-30-10.",
+  "name": "Forge ui.md — Design Engineering",
+  "short_name": "Forge ui.md",
+  "description": "Sistema modular de Design Engineering, Web App Studio e auditoria local de SEO + Design 60-30-10.",
   "version": "1.0.1",
   "lang": "pt-BR",
   "dir": "ltr",
