@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo.svg" alt="forge-ui-md Logo" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo.svg" alt="forge-0s1 Logo" width="60" height="60" />
   <h1>forge 0s1</h1>
   <p><strong>Modular Design Engineering, Optical Liquid Glass SDF &amp; Anti-AI System (60-30-10) for AI Coding Agents.</strong></p>
   <p>
