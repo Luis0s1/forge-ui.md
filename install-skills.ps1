@@ -1,4 +1,4 @@
-Write-Host "=== Instalando Skills & Ferramentas do Ecossistema Atelier Forge ===" -ForegroundColor Green
+Write-Host "=== Instalando Skills & Ferramentas do Ecossistema forge 0s1 ===" -ForegroundColor Green
 
 npx --yes skills@latest add emilkowalski/skills
 npx --yes skills@latest add mattpocock/skills

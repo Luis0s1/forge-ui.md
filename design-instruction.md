@@ -1,4 +1,4 @@
-# Atelier Forge — Instrução Mestra de Design Engineering, Virtual OS 3D & Arquitetura
+# forge 0s1 — Instrução Mestra de Design Engineering, Virtual OS 3D & Arquitetura
 
 **REGRA DE LEITURA OBRIGATÓRIA:** Todo agente de IA (`Claude Code`, `Codex`, `Cursor`, `Antigravity`, `Gemini`) deve ler este arquivo (`design-instruction.md`), `.skills/INDEX.md` e `.skills/core/memory-map.md` antes de planejar, criar ou editar qualquer arquivo. Abra apenas o domínio de `.skills/` necessário para a tarefa atual e aplique o **Modo de Edição Cirúrgica** sem reescrever o projeto inteiro.
 

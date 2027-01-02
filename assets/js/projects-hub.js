@@ -1,7 +1,7 @@
 const REPO_LOGOS = {
   "xadra-chess-web": "https://raw.githubusercontent.com/Luis0s1/xadra-chess-web/main/assets/logo.svg",
   "pulsechat": "https://raw.githubusercontent.com/Luis0s1/pulsechat/main/logo.svg",
-  "atelier-forge": "assets/logo.svg",
+  "forge-0s1": "assets/logo.svg",
   "playhub": "https://raw.githubusercontent.com/Luis0s1/playhub/main/icons/logo.svg"
 };
 
@@ -9,7 +9,7 @@ const FALLBACK_SVG = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none
 
 const PROJECTS_DATA = [
   { id: "playhub", name: "PlayHub", desc: "Central de jogos web leves com carregamento rápido para celular e PC.", siteUrl: "https://luis0s1.github.io/playhub/", repoUrl: "https://github.com/Luis0s1/playhub" },
-  { id: "atelier-forge", name: "Atelier Forge", desc: "Orquestrador de Design Engineering com skills em partes e Virtual OS 3D.", siteUrl: "https://luis0s1.github.io/atelier-forge/", repoUrl: "https://github.com/Luis0s1/atelier-forge" },
+  { id: "forge-0s1", name: "forge 0s1", desc: "Orquestrador de Design Engineering com skills em partes e Virtual OS 3D.", siteUrl: "https://luis0s1.github.io/forge-0s1/", repoUrl: "https://github.com/Luis0s1/forge-0s1" },
   { id: "xadra-chess-web", name: "Xadra Chess Web", desc: "Plataforma web de xadrez responsiva com controles táteis no navegador.", siteUrl: "https://luis0s1.github.io/xadra-chess-web/", repoUrl: "https://github.com/Luis0s1/xadra-chess-web" },
   { id: "pulsechat", name: "PulseChat", desc: "Aplicação de mensageria web em tempo real leve e de baixa latência.", siteUrl: "https://luis0s1.github.io/pulsechat/", repoUrl: "https://github.com/Luis0s1/pulsechat" }
 ];

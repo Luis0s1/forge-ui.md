@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-echo "=== Instalando Skills & Ferramentas do Ecossistema Atelier Forge ==="
+echo "=== Instalando Skills & Ferramentas do Ecossistema forge 0s1 ==="
 
 npx --yes skills@latest add emilkowalski/skills
 npx --yes skills@latest add mattpocock/skills

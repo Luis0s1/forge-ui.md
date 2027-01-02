@@ -1,9 +1,9 @@
 ---
-name: atelier-forge
+name: forge-0s1
 description: Design and front-end orchestrator for web interfaces. Use when building, reviewing or refactoring UI, colour and typography, motion and 3D or glass effects, SEO/GEO, conversion, hosting, privacy, LGPD compliance, mobile QA, or when choosing external skills. Loads only the module the current task needs. Also applies the "ponytail" rule: the smallest change that fully solves the task.
 ---
 
-# Atelier Forge
+# forge 0s1
 
 Before any edit, read `design-instruction.md`, then open only the module for the task's domain (see the routing table). Never load every module at once.
 

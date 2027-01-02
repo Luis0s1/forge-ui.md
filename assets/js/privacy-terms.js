@@ -1,6 +1,6 @@
-const CONSENT_KEY = "atelier_forge_privacy_v1";
-const PREFS_KEY = "atelier_forge_prefs_v1";
-const GALLERY_KEY = "atelier_forge_gallery_v1";
+const CONSENT_KEY = "forge_forge_privacy_v1";
+const PREFS_KEY = "forge_forge_prefs_v1";
+const GALLERY_KEY = "forge_forge_gallery_v1";
 
 const toast = document.getElementById("consent-toast");
 const modalTerms = document.getElementById("modal-terms");
@@ -15,7 +15,7 @@ function getStoredPrefs() {
   try { return JSON.parse(localStorage.getItem(PREFS_KEY) || "{}"); } catch { return {}; }
 }
 
-window.AtelierPrefsStore = {
+window.forgePrefsStore = {
   savePrefs(partial) {
     const consent = getConsent();
     if (!consent?.cachePos) return;
@@ -32,14 +32,14 @@ window.AtelierPrefsStore = {
     if (typeof prefs.animOff === "boolean" && typeof window.setAnimationsState === "function") {
       window.setAnimationsState(prefs.animOff);
     }
-    window.AtelierGalleryStore?.load();
+    window.forgeGalleryStore?.load();
   }
 };
 
 function saveConsent(prefs) {
   if (!prefs.cachePos && !prefs.ghCache) {
     try { localStorage.clear(); } catch {}
-    window.AtelierGalleryStore?.clearMemory();
+    window.forgeGalleryStore?.clearMemory();
     if (toast) toast.hidden = true;
     return;
   }
@@ -47,17 +47,17 @@ function saveConsent(prefs) {
     localStorage.setItem(CONSENT_KEY, JSON.stringify({ ...prefs, updatedAt: Date.now() }));
   } catch {}
   if (prefs.cachePos) {
-    window.AtelierPrefsStore.savePrefs({
+    window.forgePrefsStore.savePrefs({
       lang: langs[langIdx],
       animOff: document.body.classList.contains("animations-off")
     });
-    window.AtelierGalleryStore?.sync();
+    window.forgeGalleryStore?.sync();
   } else {
     try {
       localStorage.removeItem(PREFS_KEY);
       localStorage.removeItem(GALLERY_KEY);
     } catch {}
-    window.AtelierGalleryStore?.clearMemory();
+    window.forgeGalleryStore?.clearMemory();
   }
   if (toast) toast.hidden = true;
 }
@@ -137,7 +137,7 @@ function applyLanguage(code, persist = true) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n];
   });
-  if (persist) window.AtelierPrefsStore.savePrefs({ lang: code });
+  if (persist) window.forgePrefsStore.savePrefs({ lang: code });
 }
 
 document.getElementById("btn-lang")?.addEventListener("click", () => {
@@ -145,4 +145,4 @@ document.getElementById("btn-lang")?.addEventListener("click", () => {
   applyLanguage(nextCode, true);
 });
 
-window.AtelierPrefsStore.applySaved();
+window.forgePrefsStore.applySaved();

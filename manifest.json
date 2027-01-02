@@ -1,8 +1,7 @@
 {
-  "name": "Forge ui.md — Design Engineering",
+  "name": "Forge ui.md — Design Engineering & Virtual OS 3D",
   "short_name": "Forge ui.md",
-  "description": "Sistema modular de Design Engineering, Web App Studio e auditoria local de SEO + Design 60-30-10.",
-  "version": "1.0.1",
+  "description": "Sistema modular de Design Engineering, Virtual OS 3D interativo, Web App Studio e auditoria local de SEO + Design 60-30-10.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./index.html",
@@ -19,10 +18,22 @@
   ],
   "icons": [
     {
-      "src": "assets/logo.svg",
+      "src": "./assets/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/logo.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }

@@ -1,4 +1,4 @@
 # forge ui.md
 > Modular Design Engineering, AI Agent Architecture by Luis (@luis0s1).
-- Repository: https://github.com/Luis0s1/forge-ui.md/
-- Live Site: https://luis0s1.github.io/forge-ui.md/
+- Repository: https://github.com/Luis0s1/forge-0s1/
+- Live Site: https://luis0s1.github.io/forge-0s1/

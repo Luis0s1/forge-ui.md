@@ -1,10 +1,10 @@
-# Créditos, Criadores & Skills Integradas — Atelier Forge
+# Créditos, Criadores & Skills Integradas — forge 0s1
 
 ## 1. Autor & Idealizador
 - **Luis (`@luis0s1`):** Arquitetura de ecossistema, direção visual minimalista 60-30-10, Virtual OS 3D volumétrico, Web App Studio com exportação ZIP, privacidade desativada por fábrica e fluxo modular (`https://github.com/Luis0s1`).
 
 ## 2. Ecossistema de Projetos (@luis0s1)
-- `Atelier Forge` (`Luis0s1/atelier-forge`)
+- `forge 0s1` (`Luis0s1/forge-0s1`)
 - `PlayHub` (`Luis0s1/playhub`)
 - `Xadra Chess Web` (`Luis0s1/xadra-chess-web`)
 - `PulseChat` (`Luis0s1/pulsechat`)

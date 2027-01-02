@@ -592,7 +592,7 @@
     const htmlEntry = activeFiles.find(([name]) => name.endsWith(".html"));
     const cssParts = activeFiles.filter(([name]) => name.endsWith(".css")).map(([, f]) => f.content).join("\n");
     const jsParts = activeFiles.filter(([name]) => name.endsWith(".js")).map(([, f]) => f.content).join("\n");
-    const bodyHtml = htmlEntry ? htmlEntry[1].content : `<div style="padding:16px;font-family:sans-serif;color:#fff;"><h2>${app.name}</h2><p>App criado no Atelier Forge Studio.</p></div>`;
+    const bodyHtml = htmlEntry ? htmlEntry[1].content : `<div style="padding:16px;font-family:sans-serif;color:#fff;"><h2>${app.name}</h2><p>App criado no forge 0s1 Studio.</p></div>`;
 
     return `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body{margin:0;padding:0;width:100%;height:100%;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;}${cssParts}</style></head><body>${bodyHtml}<script>${jsParts}<\/script></body></html>`;
   }
@@ -1230,7 +1230,7 @@
   }
 
   document.getElementById("btn-add-file-html")?.addEventListener("click", () => {
-    addStudioFile("index.html", `<main class="app-box">\n  <h1>Olá, Atelier Forge!</h1>\n  <p id="msg">Toque no botão abaixo.</p>\n  <button id="btn">Testar Ação</button>\n</main>`);
+    addStudioFile("index.html", `<main class="app-box">\n  <h1>Olá, forge 0s1!</h1>\n  <p id="msg">Toque no botão abaixo.</p>\n  <button id="btn">Testar Ação</button>\n</main>`);
   });
   document.getElementById("btn-add-file-css")?.addEventListener("click", () => {
     addStudioFile("style.css", `.app-box { padding: 20px; text-align: center; }\nbutton { background: #10B981; color: #052E16; border: 0; padding: 10px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; }`);
@@ -1285,13 +1285,13 @@
     const blob = ZipForge.createZipBlob(zipEntries);
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `${(appObj.name || "atelier-app").toLowerCase().replace(/\s+/g, "-")}.zip`;
+    a.download = `${(appObj.name || "forge-app").toLowerCase().replace(/\s+/g, "-")}.zip`;
     a.click();
   }
 
   document.getElementById("studio-btn-export-zip")?.addEventListener("click", () => {
     saveCurrentTextareaToStudio();
-    const name = document.getElementById("code-app-name")?.value || "AtelierApp";
+    const name = document.getElementById("code-app-name")?.value || "forgeApp";
     exportAppAsZip({ name, files: studioFiles });
   });
 
