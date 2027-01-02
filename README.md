@@ -20,20 +20,23 @@ Instead of dumping thousands of lines into a single, cumbersome prompt, the syst
 
 ---
 
-## Official Ecosystem (@luis0s1)
+<h3 id="main-projects">Main Projects</h3>
 
-| Project | Website | Repository |
-| :--- | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo.svg" width="22" height="22" alt="forge-0s1" /> **forge 0s1** | [open ↗](https://luis0s1.github.io/forge-0s1/) | [Repository ↗](https://github.com/Luis0s1/forge-0s1) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-playhub.svg" width="22" height="22" alt="PlayHub" /> **PlayHub** | [open ↗](https://luis0s1.github.io/playhub/) | [Repository ↗](https://github.com/Luis0s1/playhub) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-xadra.svg" width="22" height="22" alt="Xadra Chess Web" /> **Xadra** | [open ↗](https://luis0s1.github.io/xadra-offline/) | [Repository ↗](https://github.com/Luis0s1/xadra-offline) |
-| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-pulsechat.svg" width="22" height="22" alt="PulseChat" /> **PulseChat** | [open ↗](https://luis0s1.github.io/pulsechat/) | [Repository ↗](https://github.com/Luis0s1/pulsechat) |
+| Logo | Project | Description | Links |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo.svg" width="32" height="32" alt="forge-0s1" /> | **forge-0s1** | Modular design system, UI architecture, and interactive documentation. | [Site](https://luis0s1.github.io/forge-0s1/) · [Repo](https://github.com/Luis0s1/forge-0s1) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-playhub.svg" width="32" height="32" alt="PlayHub" /> | **PlayHub** | Interactive web platform for lightweight games and digital experiences. | [Site](https://luis0s1.github.io/playhub/) · [Repo](https://github.com/Luis0s1/playhub) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-muxora.svg" width="32" height="32" alt="Muxora" /> | **Muxora** | Web application for media and audio/video experiences. | [Site](https://luis0s1.github.io/muxora/) · [Repo](https://github.com/Luis0s1/muxora) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-festprofile.svg" width="32" height="32" alt="FestProfile" /> | **FestProfile** | Interactive web profile and event showcase app. | [Site](https://luis0s1.github.io/festprofile/) · [Repo](https://github.com/Luis0s1/festprofile) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-xadra.svg" width="32" height="32" alt="Xadra" /> | **Xadra** | Minimalist chess web app — *offline version* (official version coming soon). | [Site](https://luis0s1.github.io/xadra-offline) · [Repo](https://github.com/Luis0s1/xadra-offline) |
+| <img src="https://raw.githubusercontent.com/Luis0s1/forge-0s1/main/assets/logo/logo-pulsechat.svg" width="32" height="32" alt="PulseChat" /> | **PulseChat** | Real-time web messaging and communication application. | [Site](https://luis0s1.github.io/pulsechat/) · [Repo](https://github.com/Luis0s1/pulsechat) |
+
 
 ---
 
 #### Architecture
 ~~~~text
-forge-ui-md/
+forge-0s1/
 ├── index.html                    # Main entry
 ├── 404.html                      # Custom fallback route for GitHub Pages
 ├── README.md                     # Repository showcase and skills index (v1.3.0)
