@@ -3,7 +3,7 @@
 ## 1. Characteristics
 
 - **Solid borders** of `2px` to `3px` in high contrast (near-black on light, near-white on dark).
-- **Hard shadows with no blur:** `box-shadow: 4px 4px 0 #09090B`.
+- **Hard shadows with no blur:** `box-shadow: 4px 4px 0`.
 - **Sharp corners or a small controlled radius** (`0` to `8px`). No continuous-corner softness.
 - **Heavy grotesque display type**, tight leading, uppercase only for short labels.
 - **Flat, saturated color blocks** on a neutral base. Keep to the 60-30-10 rule: one dominant neutral, one secondary, one loud accent.
@@ -14,14 +14,14 @@ On `:hover` and `:active`, the element moves by exactly the shadow offset, so it
 
 ```css
 .brut-btn {
-  border: 3px solid #09090B;
+  border: 3px solid #;
   background: var(--accent);
-  box-shadow: 4px 4px 0 #09090B;
+  box-shadow: 4px 4px 0 ;
   transition: transform 0.1s ease-out, box-shadow 0.1s ease-out;
 }
-.brut-btn:hover  { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #09090B; }
-.brut-btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 #09090B; }
-.brut-btn:focus-visible { outline: 3px solid #09090B; outline-offset: 3px; }
+.brut-btn:hover  { transform: translate(2px, 2px); box-shadow: 2px 2px 0 # ; }
+.brut-btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 #; }
+.brut-btn:focus-visible { outline: 3px solid #; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .brut-btn { transition: none; } }
 ```
 

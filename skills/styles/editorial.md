@@ -4,7 +4,7 @@
 
 - **Asymmetric grids** inspired by the International Typographic Style (Josef Muller-Brockmann): a 12-column grid with deliberately uneven use, so some columns stay empty.
 - **Strict flush-left alignment.** Ragged right. No centered body text.
-- **Hairline rules:** thin semi-transparent dividers, for example `border-top: 1px solid rgba(0, 0, 0, 0.12)` (use `rgba(255, 255, 255, 0.14)` in dark mode).
+- **Hairline rules:** thin semi-transparent dividers, for example `border-top: 1px solid rgba()' (use `rgba()` in dark mode).
 - **Generous negative space:** margins and gaps that feel like a gallery wall. Whitespace is content.
 - **Type pairing:** one grotesque or neo-grotesque sans plus, optionally, one serif for long-form text. Maximum two families.
 
@@ -22,7 +22,7 @@ Build the hero in three stacked planes:
 .hero__title { font-size: clamp(4rem, 12vw, 11rem); line-height: 0.9; letter-spacing: -0.04em; z-index: -1; position: relative; }
 .hero__subject {
   position: absolute; z-index: 1; inset-inline-end: 8%; bottom: 0;
-  filter: drop-shadow(0 24px 32px rgba(0, 0, 0, 0.25));
+  filter: drop-shadow(0 24px 32px rgba());
 }
 ```
 

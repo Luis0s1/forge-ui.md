@@ -16,9 +16,9 @@
   background: var(--clay-bg);
   border-radius: 28px;
   box-shadow:
-    inset 6px 6px 12px rgba(255, 255, 255, 0.7),   /* top-left light */
-    inset -6px -6px 12px rgba(0, 0, 0, 0.12),      /* bottom-right shade */
-    0 18px 40px rgba(60, 40, 20, 0.18);            /* soft cast shadow */
+    inset 6px 6px 12px rgba(),   /* top-left light */
+    inset -6px -6px 12px rgba(),      /* bottom-right shade */
+    0 18px 40px rgba();            /* soft cast shadow */
 }
 @supports (corner-shape: squircle) {
   .clay { border-radius: 36px; corner-shape: squircle; }

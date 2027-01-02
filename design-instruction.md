@@ -22,11 +22,11 @@ Antes de escrever código em um projeto novo, pergunte ao usuário:
 ---
 
 ## 3. Precisão Óptica, Liquid Glass SDF & Anti-Clichês de IA ("AI Tells")
-- **Liquid Glass Óptico (Zero Ruído):** Nunca usar `<feTurbulence>` (gera granulação pixelada). Gerar mapa de deslocamento **SDF suave** via `<canvas>` com `92%` central neutro `rgb(128,128,128)` e refração convexa (`smootherstep`) apenas nas bordas (`8px–14px`), `color-interpolation-filters="sRGB"` e borda especular direcional `135deg` (`1px`).
+- **Liquid Glass Óptico (Zero Ruído):** Nunca usar `<feTurbulence>` (gera granulação pixelada). Gerar mapa de deslocamento **SDF suave** via `<canvas>` com `92%` central neutro `rgb()` e refração convexa (`smootherstep`) apenas nas bordas (`8px–14px`), `color-interpolation-filters="sRGB"` e borda especular direcional `135deg` (`1px`).
 - **Matemática de Superfície & Cores (60-30-10):**
-  - **60% Dominante:** `#09090B` / `#111115` (nunca `#000` ou `#FFF` puros).
-  - **30% Secundária:** `#17171D`, bordas translúcidas `rgba(255,255,255,0.09)` e textos `#FAFAFA` / `#A1A1AA`.
-  - **10% Destaque:** `#10B981` (ação primária única), `#38BDF8`, `#F59E0B`, `#EF4444`.
+  - **60% Dominante:**(nunca `#000000` ou `#FFFFFF` puros).
+  - **30% Secundária:**
+  - **10% Destaque:**  (ação primária única)
   - **Raios Concêntricos:** `raio_interno = raio_externo - padding`.
   - **Gradientes Vivos:** Interpolar em `OKLCH` para eliminar zonas cinzentas no meio.
   - **Proporções & Mobile:** Espessura do traço de ícones alinhada ao peso da fonte; usar `100dvh` em vez de `100vh`; `mix-blend-mode: multiply` em fotos com fundo branco; elevação no modo escuro por luminosidade de superfície (sem caixas pesadas / *anti-boxy UI*).

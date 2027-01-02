@@ -2,7 +2,7 @@
 
 ## 1. Base
 
-- Background `#09090B` (near-black suitable for OLED) with CSS-only geometric grids (`0 KB` of images) and monospaced technical details (coordinates, version tags, status lines).
+- Background (near-black suitable for OLED) with CSS-only geometric grids (`0 KB` of images) and monospaced technical details (coordinates, version tags, status lines).
 - One neon hue per project (cyan, magenta, or lime), plus neutrals. A second neon only as a rare alert color.
 
 ## 2. Realistic Neon
@@ -11,8 +11,8 @@ A real neon tube has a near-white hot core and colored light bleeding outward. R
 
 ```css
 .neon {
-  --neon: #22d3ee;
-  color: #ffffff;
+  --neon: #;
+  color: #;
   text-shadow:
     0 0 12px var(--neon),
     0 0 28px var(--neon),
@@ -20,8 +20,8 @@ A real neon tube has a near-white hot core and colored light bleeding outward. R
 }
 .grid-bg {
   background-image:
-    linear-gradient(rgba(34, 211, 238, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(34, 211, 238, 0.08) 1px, transparent 1px);
+    linear-gradient(rgba() 1px, transparent 1px),
+    linear-gradient(90deg, rgba() 1px, transparent 1px);
   background-size: 32px 32px;
 }
 @media (prefers-reduced-motion: reduce) { .neon { animation: none; } }
